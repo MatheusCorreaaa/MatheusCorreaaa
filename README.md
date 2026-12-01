@@ -19,7 +19,7 @@
 ## Projetos em destaque
 
 <p>
-  <a href="https://github.com/MatheusCorreaaa/job-hunter"><img width="100%" src="./assets/job-hunter.gif" alt="Job Hunter — Encontre vagas de estágio e júnior em tecnologia e acompanhe suas candidaturas no desktop. Electron · Node.js. Abrir repositório."></a>
+  <a href="https://github.com/MatheusCorreaaa/job-hunter"><img width="100%" src="./assets/job-hunter.svg" alt="Job Hunter — Encontre vagas de estágio e júnior em tecnologia e acompanhe suas candidaturas no desktop. Electron · Node.js. Abrir repositório."></a>
 </p>
 
 <p>
