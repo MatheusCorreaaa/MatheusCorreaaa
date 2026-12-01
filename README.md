@@ -19,13 +19,22 @@
 ## Projetos em destaque
 
 <p>
-  <a href="https://github.com/MatheusCorreaaa/job-hunter"><img width="100%" src="./assets/job-hunter.svg" alt="Job Hunter — Encontre vagas de estágio e júnior em tecnologia e acompanhe suas candidaturas no desktop. Electron · Node.js. Abrir repositório."></a>
+  <a href="https://github.com/MatheusCorreaaa/job-hunter"><picture>
+    <source type="image/gif" srcset="./assets/job-hunter.gif">
+    <img width="100%" src="./assets/job-hunter.svg" alt="Job Hunter — Encontre vagas de estágio e júnior em tecnologia e acompanhe suas candidaturas no desktop. Electron · Node.js. Abrir repositório.">
+  </picture></a>
 </p>
 
 <p>
-  <a href="https://github.com/MatheusCorreaaa/ResolutionFast"><img width="100%" src="./assets/resolution-fast.svg" alt="Resolution Fast — Salve suas resoluções favoritas e alterne entre elas com um atalho de teclado no Windows. C# · WinForms. Abrir repositório."></a>
+  <a href="https://github.com/MatheusCorreaaa/ResolutionFast"><picture>
+    <source type="image/gif" srcset="./assets/resolution-fast.gif">
+    <img width="100%" src="./assets/resolution-fast.svg" alt="Resolution Fast — Salve suas resoluções favoritas e alterne entre elas com um atalho de teclado no Windows. C# · WinForms. Abrir repositório.">
+  </picture></a>
 </p>
 
 <p>
-  <a href="https://matheuscorreaaa.github.io/tnyc-alphaville/"><img width="100%" src="./assets/tnyc-alphaville.svg" alt="The New York Coffee — Explore o cardápio de cafés e brunch e planeje sua visita à unidade Rio Negro, em Alphaville. HTML · CSS · JavaScript. Visitar o site."></a>
+  <a href="https://matheuscorreaaa.github.io/tnyc-alphaville/"><picture>
+    <source type="image/gif" srcset="./assets/tnyc-alphaville.gif">
+    <img width="100%" src="./assets/tnyc-alphaville.svg" alt="The New York Coffee — Explore o cardápio de cafés e brunch e planeje sua visita à unidade Rio Negro, em Alphaville. HTML · CSS · JavaScript. Visitar o site.">
+  </picture></a>
 </p>
